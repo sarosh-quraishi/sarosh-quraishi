@@ -14,6 +14,7 @@ protocol. Filed as [garak issue #2436](https://github.com/NVIDIA/garak/issues/24
 
 - Contributor: [OWASP AI Vulnerabilities Playground](https://github.com/OWASP/AI-Vulnerabilities-Playground)
 - Active: garak (NVIDIA red-teaming framework)
+- Comment: [PyRIT #2241](https://github.com/microsoft/PyRIT/issues/2241) — proposed `AgenticTarget + ToolCallScorer` abstraction for gate-level verdict scoring
 
 ## Stack
 

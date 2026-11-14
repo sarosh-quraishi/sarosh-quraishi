@@ -1,16 +1,24 @@
-## Hi there 👋
+# Sarosh Quraishi
 
-<!--
-**sarosh-quraishi/sarosh-quraishi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Application Architect - AI integration at IBM (SAP account), Munich. 12 years research, 11 years industry.
+Ph.D. computational mechanics → Intel AI/ML solution specialist → agentic AI pipelines.
 
-Here are some ideas to get you started:
+## Current focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[buildcraft-agent](https://github.com/sarosh-quraishi/buildcraft-agent)** — runtime
+authorization harness for agentic AI systems. Builds a toy coding agent, then attacks it
+with automated probes (HITL bypass, command swap, RAG poisoning) via a pluggable `Target`
+protocol. Filed as [garak issue #2436](https://github.com/NVIDIA/garak/issues/2436).
+
+## Open source
+
+- Contributor: [OWASP AI Vulnerabilities Playground](https://github.com/OWASP/AI-Vulnerabilities-Playground)
+- Active: garak (NVIDIA red-teaming framework)
+
+## Stack
+
+Python · FastAPI · pydantic-ai · LangGraph · Kubernetes · SAP BTP · AWS · chromadb · garak
+
+## Certifications
+
+AWS Certified Solutions Architect – Associate · AWS Certified AI Practitioner
